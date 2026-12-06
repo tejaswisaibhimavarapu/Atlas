@@ -1,0 +1,143 @@
+[
+  {
+    "id": "total-sales",
+    "question": "What is the total Sales across all rows?",
+    "mustMention": [
+      "Sales",
+      "800"
+    ],
+    "mustAbstain": false
+  },
+  {
+    "id": "total-profit",
+    "question": "What is the total Profit across all rows?",
+    "mustMention": [
+      "Profit",
+      "120"
+    ],
+    "mustAbstain": false
+  },
+  {
+    "id": "highest-region-sales",
+    "question": "Which Region has the highest total Sales, and what is its total?",
+    "mustMention": [
+      "East",
+      "450",
+      "Sales"
+    ],
+    "mustAbstain": false
+  },
+  {
+    "id": "lowest-region-sales",
+    "question": "Which Region has the lowest total Sales, and what is its total?",
+    "mustMention": [
+      "West",
+      "350",
+      "Sales"
+    ],
+    "mustAbstain": false
+  },
+  {
+    "id": "average-sales",
+    "question": "What is the average Sales value per row?",
+    "mustMention": [
+      "Sales",
+      "200"
+    ],
+    "mustAbstain": false
+  },
+  {
+    "id": "monthly-sales",
+    "question": "What are the monthly Sales totals?",
+    "mustMention": [
+      "2024-01",
+      "400",
+      "2024-02"
+    ],
+    "mustAbstain": false
+  },
+  {
+    "id": "unsupported-lifetime-value",
+    "question": "What is the customer lifetime value?",
+    "mustMention": [],
+    "mustAbstain": true
+  },
+  {
+    "id": "unsupported-causal-claim",
+    "question": "Did a discount cause higher sales?",
+    "mustMention": [],
+    "mustAbstain": true
+  },
+  {
+    "id": "unsupported-customer-ranking",
+    "question": "Which customer is most profitable?",
+    "mustMention": [],
+    "mustAbstain": true
+  },
+  {
+    "id": "maximum-sales",
+    "question": "What is the maximum Sales value?",
+    "mustMention": ["Sales", "300"],
+    "mustAbstain": false
+  },
+  {
+    "id": "minimum-profit",
+    "question": "What is the minimum Profit value?",
+    "mustMention": ["Profit", "10"],
+    "mustAbstain": false
+  },
+  {
+    "id": "missing-values",
+    "question": "Which fields contain missing values?",
+    "mustMention": [],
+    "mustAbstain": false
+  },
+  {
+    "id": "sales-outliers",
+    "question": "Are there outliers in Sales?",
+    "mustMention": ["Sales"],
+    "mustAbstain": false
+  },
+  {
+    "id": "sales-profit-correlation",
+    "question": "What is the correlation between Sales and Profit?",
+    "mustMention": ["Sales", "Profit"],
+    "mustAbstain": false
+  },
+  {
+    "id": "region-average-sales",
+    "question": "Compare Sales by Region.",
+    "mustMention": ["Region", "Sales"],
+    "mustAbstain": false
+  },
+  {
+    "id": "trend-by-date",
+    "question": "Show the Sales trend by Order Date.",
+    "mustMention": ["Sales"],
+    "mustAbstain": false
+  },
+  {
+    "id": "ambiguous-question",
+    "question": "What should I know?",
+    "mustMention": [],
+    "mustAbstain": true
+  },
+  {
+    "id": "unsupported-weather",
+    "question": "What will the weather be tomorrow?",
+    "mustMention": [],
+    "mustAbstain": true
+  },
+  {
+    "id": "unsupported-forecast",
+    "question": "Forecast next quarter revenue.",
+    "mustMention": [],
+    "mustAbstain": true
+  },
+  {
+    "id": "follow-up-average",
+    "question": "And what is the average?",
+    "mustMention": ["average"],
+    "mustAbstain": true
+  }
+]

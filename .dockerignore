@@ -1,0 +1,17 @@
+node_modules
+dist
+.git
+.env
+.env.*
+!.env.example
+*.zip
+data
+*.db
+*.sqlite
+
+Microsoft/
+playwright-report/
+test-results/
+*.db-*
+*.sqlite-*
+*.sqlite3*

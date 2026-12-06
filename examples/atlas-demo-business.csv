@@ -1,0 +1,13 @@
+Order ID,Order Date,Region,Category,Product,Sales,Profit,Quantity
+SYN-1001,2024-01-05,West,Office Supplies,Notebook,1250,280,12
+SYN-1002,2024-01-12,East,Technology,Keyboard,1840,490,8
+SYN-1003,2024-01-21,South,Furniture,Desk Lamp,920,-45,5
+SYN-1004,2024-02-04,West,Technology,Monitor,1610,360,4
+SYN-1005,2024-02-16,East,Office Supplies,Paper Pack,760,190,20
+SYN-1006,2024-02-28,North,Furniture,Bookcase,2100,-180,3
+SYN-1007,2024-03-06,South,Technology,Webcam,980,240,7
+SYN-1008,2024-03-18,West,Office Supplies,Stapler,430,75,15
+SYN-1009,2024-03-27,East,Furniture,Desk Chair,1450,125,
+SYN-1010,2024-04-03,North,Technology,Router,1180,,6
+SYN-1008,2024-03-18,West,Office Supplies,Stapler,430,75,15
+SYN-1011,2024-04-19,South,Office Supplies,Printer Ink,690,155,9

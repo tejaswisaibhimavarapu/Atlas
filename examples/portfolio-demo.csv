@@ -1,0 +1,16 @@
+Date,Region,Product,Units,Unit Price,Revenue,Marketing Spend,Channel
+2026-01-05,North,Widget A,120,25,3000,420,Online
+2026-01-08,South,Widget B,85,32,2720,360,Retail
+2026-01-12,East,Widget A,140,25,3500,500,Online
+2026-01-15,West,Widget C,65,40,2600,290,Retail
+2026-01-20,North,Widget B,105,32,3360,410,Online
+2026-02-03,South,Widget C,90,40,3600,450,Online
+2026-02-07,East,Widget B,110,32,3520,390,Retail
+2026-02-10,West,Widget A,155,25,3875,520,Online
+2026-02-14,North,Widget C,70,40,2800,300,Retail
+2026-02-19,South,Widget A,130,25,3250,430,Online
+2026-03-02,East,Widget C,95,40,3800,460,Retail
+2026-03-06,West,Widget B,125,32,4000,470,Online
+2026-03-11,North,Widget A,160,25,4000,550,Online
+2026-03-15,South,Widget B,100,32,3200,380,Retail
+2026-03-20,East,Widget A,115,25,2875,340,Retail

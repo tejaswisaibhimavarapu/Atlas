@@ -1,0 +1,3 @@
+export type SegmentResult = { dimension: string; measure: string; groups: { label: string; total: number; count: number; average: number; min: number; max: number; share: number | null; cumulativeShare: number | null; rank: number }[]; allGroupCount: number; validRows: number; excludedRows: number; total: number; paretoEligible: boolean; message: string }
+export function analyzeSegments(rows: unknown[], dimension: string, measure: string, options?: { limit?: number; minCount?: number; unit?: string; weighting?: { numerator: string; denominator: string } | null; sortBy?: 'total' | 'average' | 'count' }): SegmentResult
+export function exportSegmentAnalysisCsv(result: SegmentResult): string
