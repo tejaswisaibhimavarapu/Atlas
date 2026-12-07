@@ -3,7 +3,7 @@
 ATLAS turns an uploaded spreadsheet into a workspace for business analysis. It profiles the data, selects appropriate KPI aggregations, and answers questions such as **How can I improve my sales?** with computed findings, comparison charts, and next steps tied to evidence.
 
 ## Run the demo
-
+You can try the demo without a Gemini API key.
 Use Node.js 22.12 or later. From the project directory:
 
 ```powershell
